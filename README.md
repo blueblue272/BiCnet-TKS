@@ -6,7 +6,7 @@ PyTorch implementation of [BiCnet-TKS: Learning Efficient Spatial-Temporal Repre
 
 | Dataset | Checkpoint |
 | --- | --- |
-| MARS | `bicnet-tks-mars-ep150.pth.tar` |
+| MARS | [bicnet-tks-mars-ep150.pth.tar](https://github.com/blueblue272/BiCnet-TKS/releases/download/v1.1.0/bicnet-tks-mars-ep150.pth.tar) |
 
 ## Setup
 
