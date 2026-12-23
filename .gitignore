@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+.ruff_cache/
+.pytest_cache/
+runs/
+weights/
+data/
+*.pth
+*.pth.tar
+*.log
+.env
